@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Cache files
+checked.json
+available.json
+available_domains.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
